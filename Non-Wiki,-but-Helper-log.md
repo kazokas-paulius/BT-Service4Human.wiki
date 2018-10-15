@@ -14,19 +14,19 @@ Spring project Setup tutorial
 5.3. Open MySQL Workbench and create database.
 5.4. In Eclipse application.properties should look like this:
 
-spring.flyway.enabled=true
-spring.jpa.hibernate.naming-strategy=org.hibernate.cfg.ImprovedNamingStrategy
-spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect
-spring.jpa.hibernate.ddl-auto=none
-spring.application.name=frontapi
-server.port=8081
-server.servlet.context-path=/
-spring.datasource.url=jdbc:mysql://localhost:3306/db_name?useSSL=false
-spring.datasource.username=username
-spring.datasource.password=password
-spring.datasource.driver-class-name=com.mysql.jdbc.Driver
-spring.jpa.show-sql=true
-spring.thymeleaf.cache=false
+  spring.flyway.enabled=true
+  spring.jpa.hibernate.naming-strategy=org.hibernate.cfg.ImprovedNamingStrategy
+  spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect
+  spring.jpa.hibernate.ddl-auto=none
+  spring.application.name=frontapi
+  server.port=8081
+  server.servlet.context-path=/
+  spring.datasource.url=jdbc:mysql://localhost:3306/db_name?useSSL=false
+  spring.datasource.username=username
+  spring.datasource.password=password
+  spring.datasource.driver-class-name=com.mysql.jdbc.Driver
+  spring.jpa.show-sql=true
+  spring.thymeleaf.cache=false
 
 5.5. Create 'db' folder in 'src/main/resources' then 'migration' folder in 'db' folder
 5.6. In 'migration' folder create 'createTable.sql' and 'insertValues.sql' files
