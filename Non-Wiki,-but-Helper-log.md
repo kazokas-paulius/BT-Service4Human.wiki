@@ -9,12 +9,12 @@ Spring project Setup tutorial
 
 4. Create Entity - create structure
 5. Create Service - functionality (interface)
-5.1. Create Repository - mysql methods (interface)
-5.2. Create ServiceImpl - override Service methods
-5.3. Open MySQL Workbench and create database.
-5.4. In Eclipse application.properties should look like this:
+6. Create Repository - mysql methods (interface)
+7. Create ServiceImpl - override Service methods
+8. Open MySQL Workbench and create database.
+9. In Eclipse application.properties should look like this:
 
-  spring.flyway.enabled=true
+  `spring.flyway.enabled=true
   spring.jpa.hibernate.naming-strategy=org.hibernate.cfg.ImprovedNamingStrategy
   spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect
   spring.jpa.hibernate.ddl-auto=none
@@ -27,12 +27,12 @@ Spring project Setup tutorial
   spring.datasource.driver-class-name=com.mysql.jdbc.Driver
   spring.jpa.show-sql=true
   spring.thymeleaf.cache=false
+`
+10. Create 'db' folder in 'src/main/resources' then 'migration' folder in 'db' folder
+11. In 'migration' folder create 'createTable.sql' and 'insertValues.sql' files
+12. create table query:
 
-5.5. Create 'db' folder in 'src/main/resources' then 'migration' folder in 'db' folder
-5.6. In 'migration' folder create 'createTable.sql' and 'insertValues.sql' files
-5.6.1. create table query:
-
-CREATE TABLE `userdata` (
+`CREATE TABLE `userdata` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `firstname` varchar(255) DEFAULT NULL,
   `lastname` varchar(255) DEFAULT NULL,
@@ -44,11 +44,11 @@ CREATE TABLE `userdata` (
   `comment` varchar(255) DEFAULT NULL,
   `ratting` int(1) DEFAULT NULL,
   PRIMARY KEY (`id`)
-);
+);`
 
-5.6.2. insert values query:
+13. insert values query:
 
-INSERT INTO user.userdata VALUES (
+`INSERT INTO user.userdata VALUES (
 null, 
 "Persikas",
 "Jr",
@@ -59,11 +59,11 @@ null,
 "cia_pareina_vartotojo_tekstas",
 "komentaras parejo",
 5
-);
+);`
 
-6. Create 'index.html' and 'style.css' (or create .sass file and generate css file (taip tures but)
+14. Create 'index.html' and 'style.css' (or create .sass file and generate css file (taip tures but)
 in 'src/main/resources/templates' folder
-7. Create Controller - views (thymeleaf)
+15. Create Controller - views (thymeleaf)
 
 -------------------------------------------------------------------------------------------------------
 
