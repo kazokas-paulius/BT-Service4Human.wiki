@@ -7,10 +7,10 @@ Spring project Setup tutorial
 3. Eclipse open workspace > select lt.baltictalents repository.
 (should fucking work)
 
-4. Create Entity - create structure.
-5. Create Service - functionality. (interface)
-6. Create Repository - mysql methods. (interface)
-7. Create ServiceImpl - override Service methods.
+4. Create **Entity** - create structure.
+5. Create **Service** - functionality. (interface)
+6. Create **Repository** - mysql methods. (interface)
+7. Create **ServiceImpl** - override Service methods.
 8. Open MySQL Workbench and create database.
 9. In Eclipse application.properties should look like this:
 
@@ -28,8 +28,8 @@ Spring project Setup tutorial
   spring.jpa.show-sql=true
   spring.thymeleaf.cache=false`
 
-10. Create 'db' folder in 'src/main/resources' then 'migration' folder in 'db' folder
-11. In 'migration' folder create 'createTable.sql' and 'insertValues.sql' files
+10. Create '_db_' folder in '**src/main/resources**' then '_migration_' folder in '**db**' folder.
+11. In 'migration' folder create '_createTable.sql_' and '_insertValues.sql_' files.
 12. create table query:
 
 `CREATE TABLE `userdata` (
@@ -61,9 +61,9 @@ null,
 5
 );`
 
-14. Create 'index.html' and 'style.css' (or create .sass file and generate css file (taip tures but)
-in 'src/main/resources/templates' folder.
-15. Create Controller - views. (thymeleaf)
+14. Create '_index.html_' and '_style.css_' (or create .sass file and generate css file (taip tures but)
+in '**src/main/resources/templates**' folder.
+15. Create **Controller** - views. (thymeleaf)
 
 -------------------------------------------------------------------------------------------------------
 
