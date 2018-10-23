@@ -1,4 +1,4 @@
-Spring project Setup tutorial
+### Spring project Setup tutorial by Paulius Kazokas
 -------------------------------------------------------------------------------------------------------
 0. GitKraken > Init > Github.com > setup project.
 1. [Spring Project Generator](https://start.spring.io/).
