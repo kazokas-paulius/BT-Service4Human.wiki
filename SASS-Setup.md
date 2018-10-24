@@ -8,7 +8,7 @@
 2. Inside **.html** file and inse **<html>** tag type `xmlns:th="http://www.thymeleaf.org"`.
 
 **Since it's Spring project we have to play by its rules!**
-**After you created web-page design, always save** .css/.min.css **files inside** _'static'_ **folder, so it can reach it via thymeleaf!**
+**After you created web-page design, always save** .css/.min.css **files inside** _'static'_ **folder, so it can reach it via thymeleaf!** Sadly, when you adjust changes, you have to copy/paste generated **style.min.css** file to _static/css folder_.
 
 2.1. Inside _<head>_ tags create _<link>_ tag and set _.css/.min.css_ path (in this case I added additional _'css'_ folder) `<link rel="stylesheet" href="../static/css/style.min.css" th:href="@{/css/style.min.css}">` (first _href_ is for **HTML** syntax, second _href_ for **thymeleaf** syntax).
 
